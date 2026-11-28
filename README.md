@@ -1,4 +1,4 @@
-[./assets/banner.png]
+<img src="./assets/banner.png" alt="Yash Developer Banner" width="100%" />
 
 ## 👋 Hi there
 
@@ -21,27 +21,29 @@ Beyond web development, I work with **C, C++, VHDL, and microcontrollers (`ESP32
 
 ## 💻 Tech Stack
 
-[https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E]
-[https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white]
-[https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white]
-[https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white]
-[https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB]
-[https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white]
-[https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB]
-[https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white]
-[https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white]
-[https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB]
-[https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54]
-[https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi]
-[https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white]
-[https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white]
-[https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34]
-[https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white]
-[https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white]
-[https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white]
-[https://img.shields.io/badge/VHDL-%235C2D91.svg?style=for-the-badge&logo=microchip&logoColor=white]
-[https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white]
-[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white]
+<p>
+  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" />
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" alt="Firebase" />
+  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/VHDL-%235C2D91.svg?style=for-the-badge&logo=microchip&logoColor=white" alt="VHDL" />
+  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
 ---
 
@@ -58,20 +60,20 @@ Beyond web development, I work with **C, C++, VHDL, and microcontrollers (`ESP32
 ## 📊 GitHub Activity
 
 <div align="center">
-
-[https://github-readme-stats.vercel.app/api?username=yashrazz2&show_icons=true&bg_color=080808&title_color=D41514&icon_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false]
-[https://github-readme-stats.vercel.app/api/top-langs/?username=yashrazz2&layout=compact&bg_color=080808&title_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false]
-
+  <img src="https://github-readme-stats.vercel.app/api?username=yashrazz2&show_icons=true&bg_color=080808&title_color=D41514&icon_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrazz2&layout=compact&bg_color=080808&title_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false" alt="Top Languages" />
 </div>
 
 ---
 
-[./assets/japan-banner.png]
+<img src="./assets/japan-banner.png" alt="Japan Horizon" width="100%" />
 
 ## 🌐 Socials:
 
-[[https://img.shields.io/badge/Portfolio-%23D41514.svg?style=flat-square&logo=firefox&logoColor=white]](https://yashrazz-dev.web.app)
-[[https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white]](https://instagram.com/yashrazz.dev)
-[[https://img.shields.io/badge/Email-%23080808.svg?style=flat-square&logo=gmail&logoColor=white]](mailto:theyashrazz@gmail.com)
+<p>
+  <a href="https://yashrazz-dev.web.app"><img src="https://img.shields.io/badge/Portfolio-%23D41514.svg?style=flat-square&logo=firefox&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://instagram.com/yashrazz.dev"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:theyashrazz@gmail.com"><img src="https://img.shields.io/badge/Email-%23080808.svg?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 > *"Build things that work cleanly, look intentional, and hold up under pressure."*
