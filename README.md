@@ -1,4 +1,4 @@
-
+[./assets/banner.png]
 
 ## 👋 Hi there
 
@@ -21,27 +21,27 @@ Beyond web development, I work with **C, C++, VHDL, and microcontrollers (`ESP32
 
 ## 💻 Tech Stack
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E]
+[https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white]
+[https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white]
+[https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white]
+[https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB]
+[https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white]
+[https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB]
+[https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white]
+[https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white]
+[https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB]
+[https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54]
+[https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi]
+[https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white]
+[https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white]
+[https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34]
+[https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white]
+[https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white]
+[https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white]
+[https://img.shields.io/badge/VHDL-%235C2D91.svg?style=for-the-badge&logo=microchip&logoColor=white]
+[https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white]
+[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white]
 
 ---
 
@@ -50,28 +50,28 @@ Beyond web development, I work with **C, C++, VHDL, and microcontrollers (`ESP32
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
 | **[Kanjiku](https://kanji-ku.web.app)** | Japanese character & vocabulary platform with SM-2 spaced repetition | Vanilla JS · CSS Tokens · Node.js/Express · Supabase · Firebase |
-| **[AniSync](https://www.google.com/search?q=https://anisync-io.web.app)** | Real-time anime watchlist tracker with cloud sync | HTML/CSS/JS · Firebase Auth · Cloud Firestore |
-| **[KataSpec](https://www.google.com/search?q=https://kataspec.web.app)** | Multi-track developer reference, SM-2 recall studio & live code sandbox | Modular Frontend · Node.js/Express · Supabase · Firebase |
+| **[AniSync](https://anisync-io.web.app)** | Real-time anime watchlist tracker with cloud sync | HTML/CSS/JS · Firebase Auth · Cloud Firestore |
+| **[KataSpec](https://kataspec.web.app)** | Multi-track developer reference, SM-2 recall studio & live code sandbox | Modular Frontend · Node.js/Express · Supabase · Firebase |
 
 ---
 
 ## 📊 GitHub Activity
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
+[https://github-readme-stats.vercel.app/api?username=yashrazz2&show_icons=true&bg_color=080808&title_color=D41514&icon_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false]
+[https://github-readme-stats.vercel.app/api/top-langs/?username=yashrazz2&layout=compact&bg_color=080808&title_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false]
 
-
-
-&lt;/div&gt;
+</div>
 
 ---
 
-
+[./assets/japan-banner.png]
 
 ## 🌐 Socials:
 
-[Portfolio](https://www.google.com/search?q=https://yashrazz-dev.web.app)
-[Instagram](https://www.google.com/search?q=https://instagram.com/yashrazz.dev)
-[](mailto:theyashrazz@gmail.com)
+[[https://img.shields.io/badge/Portfolio-%23D41514.svg?style=flat-square&logo=firefox&logoColor=white]](https://yashrazz-dev.web.app)
+[[https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white]](https://instagram.com/yashrazz.dev)
+[[https://img.shields.io/badge/Email-%23080808.svg?style=flat-square&logo=gmail&logoColor=white]](mailto:theyashrazz@gmail.com)
 
 > *"Build things that work cleanly, look intentional, and hold up under pressure."*
