@@ -60,10 +60,9 @@ Beyond web development, I work with **C, C++, VHDL, and microcontrollers (`ESP32
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yashrazz2&show_icons=true&bg_color=080808&title_color=D41514&icon_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrazz2&layout=compact&bg_color=080808&title_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yashrazz2&show_icons=true&bg_color=080808&title_color=D41514&icon_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false&v=2" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrazz2&layout=compact&bg_color=080808&title_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false&v=2" alt="Top Languages" />
 </div>
-
 ---
 
 <img src="./assets/japan-banner.png" alt="Japan Horizon" width="100%" />
