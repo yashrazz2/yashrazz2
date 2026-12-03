@@ -57,17 +57,36 @@ Beyond web development, I work with **C, C++, VHDL, and microcontrollers (`ESP32
 
 ---
 
+## 🧠 Open-Source AI Agent Skills
+
+| Skill | Focus | Install |
+| :--- | :--- | :--- |
+| [**anti-ai-slop-ui**](https://github.com/yashrazz2/anti-ai-slop-ui) | Bans generic UI slop, fake data & mobile layout bugs | `npx skills add yashrazz2/anti-ai-slop-ui` |
+| [**project-architect**](https://github.com/yashrazz2/project-architect) | 7-doc blueprint & modular structure before coding | `npx skills add yashrazz2/project-architect` |
+| [**web-security-auditor**](https://github.com/yashrazz2/web-security-auditor) | XSS, RLS, IDOR, brute-force & webhook hardening | `npx skills add yashrazz2/web-security-auditor` |
+| [**frontend-clean-code**](https://github.com/yashrazz2/frontend-clean-code) | Modular DOM, `AbortController` & zero-CLS perf | `npx skills add yashrazz2/frontend-clean-code` |
+| [**vibe-code-reviewer**](https://github.com/yashrazz2/vibe-code-reviewer) | Root-cause debugging & pre-ship deployment QA | `npx skills add yashrazz2/vibe-code-reviewer` |
+
+---
+
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yashrazz2&show_icons=true&bg_color=080808&title_color=D41514&icon_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false&v=2" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrazz2&layout=compact&bg_color=080808&title_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false&v=2" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=yashrazz2&show_icons=true&bg_color=080808&title_color=D41514&icon_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false&hide=issues" alt="GitHub Stats" width="420" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yashrazz2&layout=compact&bg_color=080808&title_color=D41514&text_color=CDCBCA&border_color=222222&hide_border=false" alt="Top Languages" width="340" />
 </div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=yashrazz2&background=080808&border=222222&ring=D41514&fire=D41514&currStreakNum=CDCBCA&sideNums=CDCBCA&currStreakLabel=D41514&sideLabels=CDCBCA&dates=888888" alt="GitHub Streak" width="460" />
+</div>
+
 ---
 
 <img src="./assets/japan-banner.png" alt="Japan Horizon" width="100%" />
 
-## 🌐 Socials:
+## 🌐 Socials
 
 <p>
   <a href="https://yashrazz-dev.web.app"><img src="https://img.shields.io/badge/Portfolio-%23D41514.svg?style=flat-square&logo=firefox&logoColor=white" alt="Portfolio" /></a>
