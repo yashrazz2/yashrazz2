@@ -54,6 +54,8 @@ Beyond web development, I work with **C, C++, VHDL, and microcontrollers (`ESP32
 | **[Kanjiku](https://kanji-ku.web.app)** | Japanese character & vocabulary platform with SM-2 spaced repetition | Vanilla JS · CSS Tokens · Node.js/Express · Supabase · Firebase |
 | **[AniSync](https://anisync-io.web.app)** | Real-time anime watchlist tracker with cloud sync | HTML/CSS/JS · Firebase Auth · Cloud Firestore |
 | **[KataSpec](https://kataspec.web.app)** | Multi-track developer reference, SM-2 recall studio & live code sandbox | Modular Frontend · Node.js/Express · Supabase · Firebase |
+| **[Frontend Cheat Sheets](https://yashrazz2.github.io/frontend-cheat-sheets/)** | Printable 7-module reference (HTML5, CSS3, Tailwind, JS, TS, React, Next.js) | Vanilla JS · JSON Data · Print CSS · Lottie Icons |
+| **[API Hub](https://yashrazz2.github.io/api-hub/)** | Searchable directory of 108 verified APIs across 20 categories with live JSON tester | Vanilla JS · JSON Data · CORS/Auth Filters |
 
 ---
 
